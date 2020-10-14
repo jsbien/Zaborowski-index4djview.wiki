@@ -2,7 +2,7 @@
 
 **Zaborowski's treatise**
 
-The first edition called here edition A is available for download
+The first edition called here edition A is available for download from
 [Małopolska Digital
 Library](http://mbc.malopolska.pl/publication/89609) in the unbundled
 DjVu format. After removing the covers and empty pages and converting
