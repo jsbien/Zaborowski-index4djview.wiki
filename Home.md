@@ -21,4 +21,14 @@ Both documents has been supplemented with the metadata and outlines.
 
 **Transcription**
 
+The tentative transciption of the texts has been made with
+[Transkribus](http://https://transkribus.eu). The results has been
+used as the basis for indexes, which were later verified and quite
+often modified. These changes has not been applied yet to the texts
+stored in the Transkribus system.
 
+**djview4poliqarp**
+
+Unfortunately the online help doesn't cover the most recent features
+of the program. Their description is available in Polish in [a presentation](https://www.slideshare.net/jsbien/jsb-i-linde181001ipi-117452985)
+and [a paper](http://kwartjez.amu.edu.pl/teksty/teksty2016_2_26/Bien.pdf)
