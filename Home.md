@@ -19,6 +19,8 @@ available in the repository as Zaborowski-Polona.djvu.
 
 Both documents has been supplemented with the metadata and outlines.
 
+The best way to view them is to download them and use [djview](http://djvu.sourceforge.net/djview4.html).
+
 ## Unicode ##
 
 The standard of character encoding is
