@@ -44,6 +44,7 @@ extensively modified. These changes has not been applied yet to the
 texts stored in the Transkribus system.
 
 ## djview4poliqarp ##
+Th program for Debian GNU/Linux and Windows is available at https://bitbucket.org/mrudolf/djview-poliqarp/.
 
 Unfortunately the online help doesn't cover the most recent features
 of the program. 
