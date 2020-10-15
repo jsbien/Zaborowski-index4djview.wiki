@@ -19,6 +19,18 @@ available in the repository as Zaborowski-Polona.djvu.
 
 Both documents has been supplemented with the metadata and outlines.
 
+## Unicode ##
+
+The standard of character encoding is
+[Unicode](https://www.unicode.org/); the selected so called Private
+Use Area characters are used according to the current specification of
+[Medieval Unicode Font Initiative](https://mufi.info).
+
+Interpreting printed type as Unicode characters is not always
+obvious. Some problems of this type has been discussed in Polish in
+the preprint available at
+https://www.researchgate.net/publication/341930612.
+
 ## Transcription ##
 
 The tentative transciption of the texts has been made with
@@ -70,3 +82,16 @@ they document the usage of LATIN SMALL LETTER ET as a final m.
 Secondely, they are entries allowing, when displaying an index in the
 file order, to move quickly to a specific page or, when both A and B
 indexes are diplayed together, to the beginning of an edition.
+
+The indexes are named respectively ZaborowskiA.cvs and ZaborowskiB.csv.
+
+## Secondary indexes
+
+In the secondary indexes the fields 1 and 4 are exchanged. They are
+generated from the primary ones with a 'sed' one-liner. They are named
+respectively ZaborowskiAi.cvs and ZaborowskiBi.csv ('i" meaning
+'inverted').
+
+Loading both indexes and sorting the joined index in an alphabetic
+order allows to compare how the words were abbreviated in the A and B
+editions.
