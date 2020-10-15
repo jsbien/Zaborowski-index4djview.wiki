@@ -31,6 +31,9 @@ obvious. Some problems of this type has been discussed in Polish in
 the preprint available at
 https://www.researchgate.net/publication/341930612.
 
+Histograms of the characters used in each edition are provided in the
+repository.
+
 ## Transcription ##
 
 The tentative transciption of the texts has been made with
