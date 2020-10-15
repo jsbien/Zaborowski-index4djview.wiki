@@ -32,7 +32,8 @@ the preprint available at
 https://www.researchgate.net/publication/341930612.
 
 Histograms of the characters used in each edition are provided in the
-repository.
+repository. The have been created with the 
+[unihistext](https://bitbucket.org/jsbien/unihistext/) program.
 
 ## Transcription ##
 
