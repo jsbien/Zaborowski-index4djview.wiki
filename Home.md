@@ -50,7 +50,7 @@ of the program.
 Their description is available in Polish in [a presentation](https://www.slideshare.net/jsbien/jsb-i-linde181001ipi-117452985)
 and [a paper](http://kwartjez.amu.edu.pl/teksty/teksty2016_2_26/Bien.pdf).
 
-Index are files in a variant of the CVS format using semicolons as
+Indexes are files in a variant of the CVS format using semicolons as
 delimiters, encoded in UTF-8; they have the extension 'cvs'. Every line
 consists of three or four fields:
 
