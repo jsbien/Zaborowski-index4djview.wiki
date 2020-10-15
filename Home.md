@@ -33,7 +33,7 @@ obvious. Some problems of this type has been discussed in Polish in
 the preprint available at
 https://www.researchgate.net/publication/341930612.
 
-Histograms of the characters used in each edition are provided in the
+Histograms of the characters used in abbreviation in each edition are provided in the
 repository. The have been created with the 
 [unihistext](https://bitbucket.org/jsbien/unihistext/) program.
 
