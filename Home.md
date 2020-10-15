@@ -1,13 +1,13 @@
-#*Welcome to the Zaborowski-index4djview wiki!**#
+# *Welcome to the Zaborowski-index4djview wiki!* #
 
-##Zaborowski's treatise##
+## Zaborowski's treatise ##
 
 The first edition called here edition A is available for download from
 [Małopolska Digital
 Library](http://mbc.malopolska.pl/publication/89609) in the unbundled
 DjVu format. After removing the covers and empty pages and converting
 it to the bundled form it is available in this repository as
-Zaborowski-MBC.djvu
+Zaborowski-MBC.djvu.
 
 The second edition called here edition B is available in
 [Polona](https://polona.pl/item/73794330) as graphic files served
@@ -19,7 +19,7 @@ available in the repository as Zaborowski-Polona.djvu.
 
 Both documents has been supplemented with the metadata and outlines.
 
-##Transcription##
+## Transcription ##
 
 The tentative transciption of the texts has been made with
 [Transkribus](http://https://transkribus.eu). The results has been
@@ -27,19 +27,19 @@ used as the basis for indexes, which were later verified and
 extensively modified. These changes has not been applied yet to the
 texts stored in the Transkribus system.
 
-##djview4poliqarp##
+## djview4poliqarp ##
 
 Unfortunately the online help doesn't cover the most recent features
 of the program. 
 Their description is available in Polish in [a presentation](https://www.slideshare.net/jsbien/jsb-i-linde181001ipi-117452985)
-and [a paper](http://kwartjez.amu.edu.pl/teksty/teksty2016_2_26/Bien.pdf)
+and [a paper](http://kwartjez.amu.edu.pl/teksty/teksty2016_2_26/Bien.pdf).
 
 An index is a file in a variant of the CVS format using semicolons as
 delimiters, encoded in UTF-8. Every line consists of three or four fields:
 
-1. entry used for soting and incremental search, e.g. polonicũ
-2. reference in the form accepted by [djview](http://djvu.sourceforge.net/djview4.html) viewer
-3. description: a text  displayed for the current entry in a small window
-4. optional comment displayed after the entry
+1. entry used for soting and incremental search,
+2. reference to the relevant image fragment in the form accepted by [djview](http://djvu.sourceforge.net/djview4.html) viewer,
+3. description: a text  displayed for the current entry in a small window,
+4. optional comment displayed after the entry.
 
 ## Primary indexes ##
