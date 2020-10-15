@@ -35,11 +35,38 @@ Their description is available in Polish in [a presentation](https://www.slidesh
 and [a paper](http://kwartjez.amu.edu.pl/teksty/teksty2016_2_26/Bien.pdf).
 
 An index is a file in a variant of the CVS format using semicolons as
-delimiters, encoded in UTF-8. Every line consists of three or four fields:
+delimiters, encoded in UTF-8; they have extension cvs. Every line
+consists of three or four fields:
 
 1. entry used for soting and incremental search,
 2. reference to the relevant image fragment in the form accepted by [djview](http://djvu.sourceforge.net/djview4.html) viewer,
 3. description: a text  displayed for the current entry in a small window,
 4. optional comment displayed after the entry.
 
+The program allows to concatenate index easily. The entries can be displayed in several orders:
+* file order,
+* alphabetic word by word,
+* alphabetic letter by letter,
+* *a tergo* (with some limitations).
+
 ## Primary indexes ##
+
+The primary indexes are the indexes of abbreviations listed in the
+order of their occurences in the treatise, supplemented by some
+auxiliary entries. Hence the basic entry line has the following
+structure:
+
+1. abbreviation, e.g. 'mãibꝰ' (you need the appropriate font to display the example correctly),
+2. a local reference, e.g. 'Zaborowski_MBC.djvu?djvuopts=&highlight=561,954,133,58&page=1'; reference of this form use default color for highlighting, this can be change by adding additional djview parameter (for the references to work djview4poliqarp has to be started from the directory containing the index),
+3. description, usually empty,
+4. the abbreviated word, proceeded by REFERENCE MARK for more clear display, e.g. '※ manibus'.
+
+Additional entries are of two kinds.
+
+First of all there are entries describing words which are not
+abbreviations but are interesting for other reasons; in particular,
+they document the usage of LATIN SMALL LETTER ET as a final m.
+
+Secondely, they are entries allowing, when displaying an index in the
+file order, to move quickly to a specific page or, when both A and B
+indexes are diplayed together, to the beginning of an edition.
