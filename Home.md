@@ -45,7 +45,7 @@ used as the basis for indexes, which were later verified and
 extensively modified. These changes has not been applied yet to the
 texts stored in the Transkribus system.
 
-## djview4poliqarp ##
+## djview4poliqarp and djview##
 Th program for Debian GNU/Linux and Windows is available at https://bitbucket.org/mrudolf/djview-poliqarp/.
 
 Unfortunately the online help doesn't cover the most recent features
@@ -67,6 +67,15 @@ The program allows to concatenate indexes easily. The entries can be displayed i
 * alphabetic word by word,
 * alphabetic letter by letter,
 * *a tergo* (with some limitations).
+
+Pressing the middle mouse button in the side panel of djview4poliqarp
+should open djview displaying the relevant page; this is useful as
+djview has some features absent in djview4poliqarp, such as displaying
+outline and metadata. However for this to work the references in the
+index must contain absolute paths to the files while the repository
+provides the indexes with the relative paths only; however the user
+can change them easily to absolute ones by a simple global replacement
+in a text editor.
 
 ## Primary indexes ##
 
