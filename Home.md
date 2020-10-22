@@ -17,7 +17,7 @@ converted to DjVu with [didjvu](http://jwilk.net/software/didjvu)
 (title page and empty pages were also skipped). The result is
 available in the repository as Zaborowski-Polona.djvu.
 
-Both documents has been supplemented with the metadata and outlines.
+Both documents have been supplemented with the metadata and outlines.
 
 The best way to view them is to download them and use [djview](http://djvu.sourceforge.net/djview4.html).
 
