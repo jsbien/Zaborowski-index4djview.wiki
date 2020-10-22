@@ -57,7 +57,7 @@ Indexes are files in a variant of the CVS format using semicolons as
 delimiters, encoded in UTF-8; they have the extension 'cvs'. Every line
 consists of three or four fields:
 
-1. entry used for soting and incremental search,
+1. entry used for sorting and incremental search,
 2. reference to the relevant image fragment in the form accepted by [djview](http://djvu.sourceforge.net/djview4.html) viewer,
 3. description: a text  displayed for the current entry in a small window,
 4. optional comment displayed after the entry.
