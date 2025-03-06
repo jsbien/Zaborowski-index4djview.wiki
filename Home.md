@@ -1,5 +1,10 @@
-# *Welcome to the Zaborowski-index4djview wiki!* #
+*Welcome to the Zaborowski-index4djview wiki!* 
 
+
+Below is the poster from _Grapholinguistics in the 21st Century_
+/gʁafematik/ June 8-10, 2022 (the proceedings are still to be published). More information below the poster.
+
+![test](https://github.com/jsbien/Zaborowski-index4djview/wiki/JSB+G21C-22poster.png)
 ## Zaborowski's treatise ##
 
 The first edition called here edition A is available for download from
