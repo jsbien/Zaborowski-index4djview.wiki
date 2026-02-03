@@ -1,8 +1,13 @@
 *Welcome to the Zaborowski-index4djview wiki!* 
 
-
 Below is the poster from _Grapholinguistics in the 21st Century_
-/gʁafematik/ June 8-10, 2022 (the proceedings are still to be published). More information below the poster.
+/gʁafematik/ June 8-10, 2022 (the full paper: Janusz S. Bień (2024) “16th
+century Latin printed brevigraphs in Unicode— a computer resource .,”
+in. Grapholinguistics in the 21st Century, Palaiseau, France: Fluxus
+Editions, pp. 299–314. Available at:
+https://doi.org/10.36824/2022-graf-bien).  
+
+More information below the poster.
 
 ![test](https://github.com/jsbien/Zaborowski-index4djview/wiki/JSB+G21C-22poster.png)
 ## Zaborowski's treatise ##
