@@ -4,8 +4,8 @@ Below is the poster from _Grapholinguistics in the 21st Century_
 /gʁafematik/ June 8-10, 2022 (the full paper: Janusz S. Bień (2024) “16th
 century Latin printed brevigraphs in Unicode— a computer resource .,”
 in. Grapholinguistics in the 21st Century, Palaiseau, France: Fluxus
-Editions, pp. 299–314. Available at:
-https://doi.org/10.36824/2022-graf-bien).  
+Editions, pp. 299–314. Available at
+https://doi.org/10.36824/2022-graf-bien and https://www.researchgate.net/publication/390326449).  
 
 More information below the poster.
 
